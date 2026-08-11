@@ -1,0 +1,10 @@
+{
+  "difficulty": "medium",
+  "tags": [
+    "array",
+    "hashtable",
+    "string",
+    "sorting"
+  ],
+  "hint": "use a hash table keyed by a canonical form such as the sorted letters of each string, then return the bucket values."
+}
