@@ -62,7 +62,7 @@ gitignored there, so build it once before anything else. Install with **yarn**:
 yarn install
 ```
 
-`constructs` is pinned to 10.4.5 rather than the usual `^10.0.0`: the linked
+`constructs` is pinned to 10.8.1 rather than the usual `^10.0.0`: the linked
 devkit resolves `constructs` from its own `node_modules`, and two different
 10.x copies in one synth fail with `scope.node._scopes is not iterable`. Keep
 this equal to whatever devkit installs.
